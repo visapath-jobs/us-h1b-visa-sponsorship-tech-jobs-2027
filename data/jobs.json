@@ -418,6 +418,17 @@
     "apply_url": "https://unissant.applicantpro.com/jobs/4274808"
   },
   {
+    "company": "CTIS Inc",
+    "title": "Automation Software Tester / Quality Assurance Engineer",
+    "location": "Rockville, MD, US",
+    "country": "US",
+    "salary": "USD ≤60/hour",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-11T00:49:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=233d3530-b7bb-4482-a9ef-1796b1762a92&ccId=19000101_000001&lang=en_US&jobId=9201327060618_1&source=CC2"
+  },
+  {
     "company": "OpenArt AI",
     "title": "Senior Product Designer — Workspace & Collaboration",
     "location": "San Carlos, California, USA",
@@ -570,6 +581,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2025-05-06T16:06:45Z",
     "apply_url": "https://jobs.lever.co/loftorbital/3ae5c3e3-c1e0-4311-83b5-0b6cea03b390/apply"
+  },
+  {
+    "company": "VulcanForms",
+    "title": "Staff Program Manager, New Product Introduction",
+    "location": "Newburyport, MA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:24:27Z",
+    "apply_url": "https://ats.rippling.com/vulcanforms/jobs/6ec8b63e-2a5a-431a-94d7-e83d4e073d3b"
+  },
+  {
+    "company": "VulcanForms",
+    "title": "Sr. Program Manager, New Product Introduction",
+    "location": "Newburyport, MA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:19:19Z",
+    "apply_url": "https://ats.rippling.com/vulcanforms/jobs/49e396f9-6dfc-4fce-a943-892ca26893a2"
   },
   {
     "company": "Shipium",
@@ -1320,17 +1353,6 @@
     "apply_url": "https://careers.roblox.com/jobs/8448432?gh_jid=8448432"
   },
   {
-    "company": "Bamboo Health",
-    "title": "Software Engineer",
-    "location": "Remote (United States)",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-10T14:19:06Z",
-    "apply_url": "https://ats.rippling.com/bamboo-health-careers/jobs/9484dd36-418d-49d8-a423-f17684ed4fd3"
-  },
-  {
     "company": "Northwestern Memorial Healthcare",
     "title": "Senior Financial Analyst",
     "location": "Chicago, IL, us",
@@ -1505,17 +1527,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T19:48:03Z",
     "apply_url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
-  },
-  {
-    "company": "Shipium",
-    "title": "Machine Learning Engineer",
-    "location": "Seattle, WA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-09T16:43:54Z",
-    "apply_url": "https://ats.rippling.com/shipium/jobs/33401eb5-44b2-44b6-a341-e5d01b9551e6"
   },
   {
     "company": "LiveRamp, Inc.",
@@ -1859,17 +1870,6 @@
     "apply_url": "https://apply.workable.com/j/A6B4613E11/apply"
   },
   {
-    "company": "Cariloop",
-    "title": "Sr Product Marketing Manager -HR Pt Solutions or Emplr Benef Exp",
-    "location": "US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-03T21:53:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a761607b-bc71-4873-9f49-0e7cc3d5d848&ccId=19000101_000001&lang=en_US&jobId=9207989382893_102&source=CC2"
-  },
-  {
     "company": "Prachub",
     "title": "Backend Engineer",
     "location": "San Francisco",
@@ -1901,17 +1901,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-02T00:00:00Z",
     "apply_url": "https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/CHARLOTTE-NC/Vice-President---Lead-Securities-Python-Quantitative-Developer--_R-585626"
-  },
-  {
-    "company": "Jungheinrich Lift Truck Corporation",
-    "title": "Product Manager",
-    "location": "Houston, TX 77043, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "apply_url": "https://jungheinrichlifttruck.applicantpro.com/jobs/4293515"
   },
   {
     "company": "Wellmark, Inc.",
@@ -2198,5 +2187,16 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-10T20:40:47Z",
     "apply_url": "https://jobs.ashbyhq.com/thumbtack/8059ff29-6a2e-4547-b13a-c88e13b46201/application"
+  },
+  {
+    "company": "Mathematica",
+    "title": "Quantitative Researcher, Human Services (Remote Eligible)",
+    "location": "Cambridge, MA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-05T00:00:00Z",
+    "apply_url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/394?c=mathematica"
   }
 ]
