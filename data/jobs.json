@@ -616,17 +616,6 @@
     "apply_url": "https://ats.rippling.com/shipium/jobs/1944d584-7084-4e3a-9bfb-74d83c62a46c"
   },
   {
-    "company": "Stripe",
-    "title": "Product Designer, Revenue",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T19:28:24Z",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8485545"
-  },
-  {
     "company": "Color Health",
     "title": "Senior Analytics Engineer",
     "location": "South San Francisco, California",
@@ -746,17 +735,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-14T23:59:45Z",
     "apply_url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply"
-  },
-  {
-    "company": "Stripe",
-    "title": "Program Manager, Solutions Architecture (Product Interlock)",
-    "location": "USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T23:16:32Z",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8465119"
   },
   {
     "company": "FanDuel",
@@ -1230,17 +1208,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-11T00:14:15Z",
     "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
-  },
-  {
-    "company": "Concentrix",
-    "title": "Technical Product Manager",
-    "location": "USA Bellevue 13555 SE 36th Street",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-11T00:00:00Z",
-    "apply_url": "https://cnx.wd1.myworkdayjobs.com/external_global/job/USA-Bellevue-13555-SE-36th-Street/Technical-Product-Manager_R1789537-4"
   },
   {
     "company": "Motorola Solutions",
@@ -1870,6 +1837,28 @@
     "apply_url": "https://apply.workable.com/j/A6B4613E11/apply"
   },
   {
+    "company": "Cariloop",
+    "title": "Sr Product Marketing Manager -HR Pt Solutions or Emplr Benef Exp",
+    "location": "US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-03T21:53:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a761607b-bc71-4873-9f49-0e7cc3d5d848&ccId=19000101_000001&lang=en_US&jobId=9207989382893_102&source=CC2"
+  },
+  {
+    "company": "Coinbase",
+    "title": "Staff Product Designer, Equities & Options",
+    "location": "Remote - USA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-03T18:44:32Z",
+    "apply_url": "https://www.coinbase.com/careers/positions/8439583?gh_jid=8439583"
+  },
+  {
     "company": "Prachub",
     "title": "Backend Engineer",
     "location": "San Francisco",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-05T00:00:00Z",
     "apply_url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/394?c=mathematica"
+  },
+  {
+    "company": "Clearwater Analytics",
+    "title": "Quantitative Developer III, Securitized Products",
+    "location": "Office - New York",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-02T00:00:00Z",
+    "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---New-York/Quantitative-Developer-III--Securitized-Products_R12518"
   }
 ]
