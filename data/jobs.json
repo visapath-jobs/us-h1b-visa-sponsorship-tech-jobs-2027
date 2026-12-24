@@ -1014,13 +1014,13 @@
   {
     "company": "Remitly",
     "title": "Senior Product Designer, Remitly Card",
-    "location": "Seattle, Washington United States",
+    "location": "Arlington Virginia, United States",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Senior-Product-Designer--Remitly-Card_R_107217"
+    "apply_url": "https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Arlington-Virginia-United-States/Senior-Product-Designer--Remitly-Card_R_106848"
   },
   {
     "company": "Samsonite",
@@ -1837,17 +1837,6 @@
     "apply_url": "https://apply.workable.com/j/A6B4613E11/apply"
   },
   {
-    "company": "Cariloop",
-    "title": "Sr Product Marketing Manager -HR Pt Solutions or Emplr Benef Exp",
-    "location": "US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-03T21:53:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a761607b-bc71-4873-9f49-0e7cc3d5d848&ccId=19000101_000001&lang=en_US&jobId=9207989382893_102&source=CC2"
-  },
-  {
     "company": "Coinbase",
     "title": "Staff Product Designer, Equities & Options",
     "location": "Remote - USA",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-02T00:00:00Z",
     "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---New-York/Quantitative-Developer-III--Securitized-Products_R12518"
+  },
+  {
+    "company": "LinkedIn",
+    "title": "Senior Product Designer - Top of Funnel",
+    "location": "Sunnyvale, CA, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-30T17:29:03Z",
+    "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158808690-senior-product-designer-top-of-funnel-?oga=true"
   }
 ]
