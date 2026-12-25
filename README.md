@@ -7,7 +7,7 @@
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 200 | 54 | 1 | 2026-12-25 06:02 UTC |
+| 200 | 54 | 1 | 2026-12-25 12:02 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
@@ -125,7 +125,7 @@
 | Cotiviti | Senior Data Engineer – Risk Adjustment | South Jordan, UT, US · US | — | Registered employer | 10d | [Apply](https://careers-cotiviti.icims.com/jobs/27123/senior-data-engineer-%e2%80%93-risk-adjustment/job?in_iframe=1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
 | Gong.io | Lead Data Engineer | Austin \| Chicago \| New York City \| Salt Lake City \| San Francisco · US | — | Registered employer | 10d | [Apply](https://job-boards.greenhouse.io/gongio/jobs/4734736006) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
 | Code and Theory | Lead Engineer, Data Engineering (US) | New York, New York, United States · US | — | Registered employer | 10d | [Apply](https://www.codeandtheory.com/careers/8983529002?gh_jid=8983529002) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
-| Medpace, Inc. | Data Engineer Intern - Summer 2027 | United States-OH-Cincinnati · US | — | Registered employer | 10d | [Apply](https://uscareers-medpace.icims.com/jobs/14444/data-engineer-intern---summer-2027/job?hub=6&in_iframe=1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
+| Medpace, Inc. | Data Engineer Intern - Summer 2027 | United States-OH-Cincinnati · US | — | Registered employer | 11d | [Apply](https://uscareers-medpace.icims.com/jobs/14444/data-engineer-intern---summer-2027/job?hub=6&in_iframe=1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
 | Celldex Therapeutics | Senior Data Scientist, Commercial - Hampton, NJ | Hampton, NJ, US · US | — | Registered employer | 11d | [Apply](https://careers-celldex.icims.com/jobs/2085/senior-data-scientist%2c-commercial---hampton%2c-nj/job?in_iframe=1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
 | Autodesk | Senior Principal Software Engineer, AEC Data | WA,US; CO,US; Boston, MA, US; Remote, OR, US; Denver, CO, US; MA,US; Portland, OR, US · US | — | Registered employer · Remote | 11d | [Apply](https://autodesk.eightfold.ai/careers/job/1443154919386) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
 | Mass General Brigham | Analytics Engineer | Somerville-MA · US | — | Registered employer · Hybrid | 11d | [Apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Analytics-Engineer_RQ4088935-1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=us-h1b-visa-sponsorship-tech-jobs-2027) |
