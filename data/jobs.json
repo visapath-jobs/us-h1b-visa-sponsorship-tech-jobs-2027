@@ -330,6 +330,17 @@
     "apply_url": "https://bitwise.catsone.com/careers/101033/jobs/16852011"
   },
   {
+    "company": "Bitwise",
+    "title": "Senior LLM Inference Engineer",
+    "location": "Laurel, MD",
+    "country": "US",
+    "salary": "$282k - $332k",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-23T08:48:51Z",
+    "apply_url": "https://bitwise.catsone.com/careers/101033/jobs/16854242"
+  },
+  {
     "company": "VSolvit",
     "title": "SOFTWARE ENGINEER",
     "location": "VS CA VENTURA, Ventura, CA, US",
@@ -581,6 +592,28 @@
     "workplace_type": "hybrid",
     "posted_at": "2025-05-06T16:06:45Z",
     "apply_url": "https://jobs.lever.co/loftorbital/3ae5c3e3-c1e0-4311-83b5-0b6cea03b390/apply"
+  },
+  {
+    "company": "Rentspree",
+    "title": "Staff Product Designer",
+    "location": "Seattle, WA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T17:48:16Z",
+    "apply_url": "https://ats.rippling.com/rentspree/jobs/5eaa9538-e740-402e-bae6-fa00c30f432e"
+  },
+  {
+    "company": "PreVeil Inc",
+    "title": "Principal Product Manager, Collaboration & Productivity",
+    "location": "Remote (United States)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T15:48:47Z",
+    "apply_url": "https://ats.rippling.com/preveil/jobs/d89e538c-661d-47e2-b491-3f9da924eb58"
   },
   {
     "company": "VulcanForms",
@@ -1014,13 +1047,13 @@
   {
     "company": "Remitly",
     "title": "Senior Product Designer, Remitly Card",
-    "location": "Arlington Virginia, United States",
+    "location": "Seattle, Washington United States",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Arlington-Virginia-United-States/Senior-Product-Designer--Remitly-Card_R_106848"
+    "apply_url": "https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Senior-Product-Designer--Remitly-Card_R_107217"
   },
   {
     "company": "Samsonite",
@@ -1252,17 +1285,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-10T22:25:59Z",
     "apply_url": "https://job-boards.greenhouse.io/dataiku/jobs/6281812004"
-  },
-  {
-    "company": "Bombora, Inc.",
-    "title": "AI/Machine Learning Engineer III (Hybrid NYC or Reno, NV)",
-    "location": "New York, NY",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-10T20:32:48Z",
-    "apply_url": "https://ats.rippling.com/bombora-inc/jobs/92838b2f-a25f-4568-972c-ec36c10256e6"
   },
   {
     "company": "Woongjin, Inc",
@@ -1793,17 +1815,6 @@
     "apply_url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Postdoctoral-Researcher---Quantitative-Ecologist_R2026108867"
   },
   {
-    "company": "National Student Clearinghouse",
-    "title": "Product Manager",
-    "location": "Herndon VA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-04T00:00:00Z",
-    "apply_url": "https://studentclearinghouse.clearcompany.com/careers/jobs/aa0446f8-1199-6f4d-6370-67ae199c46d3/apply"
-  },
-  {
     "company": "NVIDIA",
     "title": "Senior Research Scientist - Generative World Models for Autonomous Driving and Physical AI",
     "location": "US, CA, Santa Clara",
@@ -2187,16 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-02T00:00:00Z",
     "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---New-York/Quantitative-Developer-III--Securitized-Products_R12518"
-  },
-  {
-    "company": "LinkedIn",
-    "title": "Senior Product Designer - Top of Funnel",
-    "location": "Sunnyvale, CA, us",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-30T17:29:03Z",
-    "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158808690-senior-product-designer-top-of-funnel-?oga=true"
   }
 ]
