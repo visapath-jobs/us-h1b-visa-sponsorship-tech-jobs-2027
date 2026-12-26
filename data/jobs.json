@@ -253,17 +253,6 @@
     "apply_url": "https://jobs.ashbyhq.com/brooklinen/811b0128-b3ce-4247-92fb-59c9b0b6839e/application"
   },
   {
-    "company": "Infinite Campus",
-    "title": "SOFTWARE ENGINEER, SR. - CLOUD (503A9926)",
-    "location": "Minneapolis, Minneapolis, MN, US",
-    "country": "US",
-    "salary": "USD 113,018.94–145,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-17T02:52:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=901f2299-0e41-47d8-bbb1-04f9f6d48676&ccId=19000101_000001&lang=en_US&jobId=9201126041048_1&source=CC2"
-  },
-  {
     "company": "Hinge Health",
     "title": "Senior Financial Analyst, Strategic Finance (R&D & Reporting)",
     "location": "San Francisco-HQ",
@@ -460,6 +449,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-24T18:06:09Z",
     "apply_url": "https://careers.astoncarter.com/us/en/job/JP-006495463"
+  },
+  {
+    "company": "PreVeil Inc",
+    "title": "Senior Product Manager, Admin Experience and Identity",
+    "location": "Remote (United States)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T14:46:18Z",
+    "apply_url": "https://ats.rippling.com/preveil/jobs/5b29a207-61b0-4c1a-9eef-73cd16ff9907"
   },
   {
     "company": "Humana",
@@ -988,6 +988,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T17:01:38Z",
     "apply_url": "https://ats.rippling.com/arcadiacareers/jobs/4efe0968-d9cc-468c-b16b-520dc69fb1a3"
+  },
+  {
+    "company": "Coupa Software, Inc.",
+    "title": "Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)",
+    "location": "San Francisco Bay Area, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T15:06:23Z",
+    "apply_url": "https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547/apply"
   },
   {
     "company": "Janney Montgomery Scott LLC",
@@ -1934,17 +1945,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-08T16:12:33Z",
     "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017309256-ai-technical-product-manager-dean-s-office?oga=true"
-  },
-  {
-    "company": "City of Philadelphia",
-    "title": "Product Services and Technical Portfolio Manager",
-    "location": "Philadelphia, PA, us",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-08T16:00:19Z",
-    "apply_url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166014619-product-services-and-technical-portfolio-manager?oga=true"
   },
   {
     "company": "Qualtrics",
