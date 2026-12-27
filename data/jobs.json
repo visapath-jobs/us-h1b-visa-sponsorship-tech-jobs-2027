@@ -1,6 +1,17 @@
 [
   {
     "company": "True Talent Solutions Partners",
+    "title": "Staff Software Engineer",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 250,000–320,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-25T02:21:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e0e882e8-09df-4b3c-b5d8-c976634f7385/application"
+  },
+  {
+    "company": "True Talent Solutions Partners",
     "title": "Product Manager, Enterprise Finance",
     "location": "San Francisco",
     "country": "US",
@@ -86,17 +97,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T17:51:01Z",
     "apply_url": "https://jobs.ashbyhq.com/beaconai/dd688fff-2702-452e-a558-cebff65f51df/application"
-  },
-  {
-    "company": "True Talent Solutions Partners",
-    "title": "Machine Learning Infrastructure Engineer",
-    "location": "San Francisco",
-    "country": "US",
-    "salary": "USD 200,000–400,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-23T17:37:07Z",
-    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e15ac997-b036-4da6-aad1-bdfc1cb19de7/application"
   },
   {
     "company": "Casepoint",
