@@ -1364,28 +1364,6 @@
     "apply_url": "https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866"
   },
   {
-    "company": "Yale University",
-    "title": "Financial Analyst 2, Post Award (FRMS)",
-    "location": "New Haven, Connecticut, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T08:00:00Z",
-    "apply_url": "https://careers.yale.edu/us/en/job/140357WD"
-  },
-  {
-    "company": "Strattec Security Corporation",
-    "title": "Product Cybersecurity & Compliance Manager",
-    "location": "Auburn Hills, MI, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T07:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/strattec/CANDIDATEPORTAL/jobs/130/apply"
-  },
-  {
     "company": "Bright Vision Technologies",
     "title": "Mid-Level Data Engineer",
     "location": "Reston, VA",
@@ -1617,6 +1595,17 @@
     "apply_url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/New-York-NY/Lead-AI-Technical-Product-Manager_R-425570"
   },
   {
+    "company": "NVIDIA",
+    "title": "Senior Technical Product Marketing Manager, NVIDIA Dynamo",
+    "location": "US, CA, Santa Clara | US, CA, Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Technical-Product-Marketing-Manager--NVIDIA-Dynamo_JR2031971"
+  },
+  {
     "company": "NVIDIA Corporation",
     "title": "Senior Technical Product Marketing Manager, NVIDIA Dynamo",
     "location": "Santa Clara, CA, US; CA,US",
@@ -1758,6 +1747,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-14T23:59:45Z",
     "apply_url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply"
+  },
+  {
+    "company": "Avery Dennison",
+    "title": "Financial Analyst, Graphics Solutions",
+    "location": "Mentor, OH, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-14T17:52:28Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000167011549-financial-analyst-graphics-solutions?oga=true"
   },
   {
     "company": "Code and Theory",
@@ -2035,17 +2035,6 @@
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-High-Performance-LLM-Training-Engineer_JR2015813"
   },
   {
-    "company": "NVIDIA",
-    "title": "Senior Math Libraries Engineer - LLM Integration and Developer Experience",
-    "location": "US, CA, Santa Clara | US, TX, Remote | US, NY, Remote | US, WA, Remote | US, CA, Remote | US, MA, Remote",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-26T00:00:00Z",
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Math-Libraries-Engineer---LLM-Integration-and-Developer-Experience_JR2019752-1"
-  },
-  {
     "company": "Flatiron Health",
     "title": "Senior Data Analytics Engineer",
     "location": "NY office",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-13T00:45:28Z",
     "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384705?gh_jid=8384705"
+  },
+  {
+    "company": "FanDuel",
+    "title": "Analytics Engineer",
+    "location": "New York City",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-12T19:29:29Z",
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8368191"
   }
 ]
