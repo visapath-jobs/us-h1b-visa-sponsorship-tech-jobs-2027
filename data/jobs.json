@@ -132,6 +132,17 @@
     "apply_url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576/application"
   },
   {
+    "company": "Smithsonian Institution",
+    "title": "Data Scientist, IS-1560-12",
+    "location": "Front Royal, VA",
+    "country": "US",
+    "salary": "USD 102,415–133,142",
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-22T19:40:37Z",
+    "apply_url": "https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e"
+  },
+  {
     "company": "Select Minds LLC",
     "title": "Senior Product Manager",
     "location": "Livonia-48152 Hybrid - US, MI",
@@ -163,17 +174,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T17:48:14Z",
     "apply_url": "https://select-minds-llc.careerplug.com/jobs/3744389"
-  },
-  {
-    "company": "Clera",
-    "title": "Founding AI/ML Engineer",
-    "location": "San Jose",
-    "country": "US",
-    "salary": "USD 200,000–400,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T17:05:49Z",
-    "apply_url": "https://jobs.ashbyhq.com/Clera/7e64d5cf-d4c5-4aa7-8c0f-1a145f7abf2f/application"
   },
   {
     "company": "Neurophos",
@@ -570,6 +570,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T17:48:16Z",
     "apply_url": "https://ats.rippling.com/rentspree/jobs/5eaa9538-e740-402e-bae6-fa00c30f432e"
+  },
+  {
+    "company": "Clera",
+    "title": "Data Infrastructure Engineer (Query Engine)",
+    "location": "San Mateo",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-23T17:14:33Z",
+    "apply_url": "https://jobs.ashbyhq.com/Clera/491e0766-0297-4371-8e96-7b11b35de438/application"
   },
   {
     "company": "PreVeil Inc",
@@ -1793,6 +1804,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017406774-staff-data-scientist?oga=true"
   },
   {
+    "company": "Avery Dennison",
+    "title": "Senior Financial Analyst, Commercial Finance - Vestcom",
+    "location": "Little Rock, AR, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-11T14:56:10Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000166677079-senior-financial-analyst-commercial-finance-vestcom?oga=true"
+  },
+  {
     "company": "Harness",
     "title": "Principal Analytics Engineer",
     "location": "Mountain View, California, United States; San Francisco, California, United States",
@@ -2176,27 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-13T00:47:31Z",
     "apply_url": "https://www.qualtrics.com/careers/us/en/job/8380009?gh_jid=8380009"
-  },
-  {
-    "company": "Qualtrics",
-    "title": "Senior Analyst, Technical Customer Manager - Product & Services",
-    "location": "Washington, District of Columbia, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-13T00:45:28Z",
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384705?gh_jid=8384705"
-  },
-  {
-    "company": "FanDuel",
-    "title": "Analytics Engineer",
-    "location": "New York City",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-12T19:29:29Z",
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8368191"
   }
 ]
