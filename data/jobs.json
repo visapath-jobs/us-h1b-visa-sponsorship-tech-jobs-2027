@@ -1,17 +1,6 @@
 [
   {
     "company": "True Talent Solutions Partners",
-    "title": "Staff Software Engineer",
-    "location": "San Francisco",
-    "country": "US",
-    "salary": "USD 250,000–320,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-25T02:21:25Z",
-    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e0e882e8-09df-4b3c-b5d8-c976634f7385/application"
-  },
-  {
-    "company": "True Talent Solutions Partners",
     "title": "Product Manager, Enterprise Finance",
     "location": "San Francisco",
     "country": "US",
@@ -97,6 +86,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T17:51:01Z",
     "apply_url": "https://jobs.ashbyhq.com/beaconai/dd688fff-2702-452e-a558-cebff65f51df/application"
+  },
+  {
+    "company": "True Talent Solutions Partners",
+    "title": "Machine Learning Infrastructure Engineer",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 200,000–400,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-23T17:37:07Z",
+    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e15ac997-b036-4da6-aad1-bdfc1cb19de7/application"
   },
   {
     "company": "Casepoint",
@@ -185,17 +185,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-21T16:25:42Z",
     "apply_url": "https://jobs.ashbyhq.com/neurophos/308930a0-4179-4afc-8305-363ed67bac2b/application"
-  },
-  {
-    "company": "VivSoft Technologies",
-    "title": "Graphic & Product Designer",
-    "location": "Remote",
-    "country": "US",
-    "salary": "USD 75,000–90,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://vivsofttechnologiesfa.applytojob.com/apply/jobs/details/suFlcMVxx5"
   },
   {
     "company": "Clera",
@@ -1210,6 +1199,17 @@
     "apply_url": "https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Principal-Machine-Learning-Engineer--Agentic-AI_P747954"
   },
   {
+    "company": "Zoetis",
+    "title": "Senior Analyst, Corporate Financial Analysis",
+    "location": "Parsippany",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/Senior-Analyst--Corporate-Financial-Analysis_JR00022028-2"
+  },
+  {
     "company": "Airbnb",
     "title": "Senior Backend Engineer, GraphQL",
     "location": "United States - Remote",
@@ -1397,17 +1397,6 @@
     "apply_url": "https://brightvisiontechnologies.applytojob.com/apply/jobs/details/1IiKlhAgIP"
   },
   {
-    "company": "Humana",
-    "title": "Lead Full Stack Engineer - NBA",
-    "location": "Boston, Massachusetts, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://careers.humana.com/us/en/job/R-421128"
-  },
-  {
     "company": "ICP Group",
     "title": "Cloud infrastructure Systems Engineer",
     "location": "Tampa, FL",
@@ -1428,50 +1417,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://mandsc.applytojob.com/apply/jobs/details/sVSHM3GW5W"
-  },
-  {
-    "company": "Maximus",
-    "title": "Financial Reporting Analyst - Enrollment & Premium Billing",
-    "location": "Remote, USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://maximus.avature.net/careers/Job-Description/Financial-Reporting-Analyst-Enrollment-Premium-Billing-Remote-USA-Remote/45714"
-  },
-  {
-    "company": "Micron Technology",
-    "title": "Data Scientist",
-    "location": "Folsom, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://micron.eightfold.ai/careers/job/46284083"
-  },
-  {
-    "company": "Remitly",
-    "title": "Senior Product Designer",
-    "location": "Seattle, Washington United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://remitly.wd5.myworkdayjobs.com/remitly_careers/job/Seattle-Washington-United-States/Senior-Product-Designer_R_107289"
-  },
-  {
-    "company": "US Foods",
-    "title": "Data Scientist",
-    "location": "Texas, Texas, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://careers.usfoods.com/us/en/job/R284653"
   },
   {
     "company": "Vizient",
@@ -1683,6 +1628,17 @@
     "apply_url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/New-York-NY/Lead-AI-Technical-Product-Manager_R-425570"
   },
   {
+    "company": "NVIDIA Corporation",
+    "title": "Senior Technical Product Marketing Manager, NVIDIA Dynamo",
+    "location": "Santa Clara, CA, US; CA,US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://nvidia.eightfold.ai/careers/job/893399391568"
+  },
+  {
     "company": "Nagarro",
     "title": "Associate Principal Engineer - Senior .NET Full Stack Developer",
     "location": "Remote, REMOTE, us",
@@ -1782,6 +1738,17 @@
     "apply_url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
   },
   {
+    "company": "AbbVie",
+    "title": "Senior Financial Analyst",
+    "location": "North Chicago, IL, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-15T01:53:46Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017444226-senior-financial-analyst?oga=true"
+  },
+  {
     "company": "Maximus",
     "title": "Engineer - Cloud Infrastructure -FedRAMP, Azure, AWS, DevOps",
     "location": "Remote, USA",
@@ -1793,17 +1760,6 @@
     "apply_url": "https://maximus.avature.net/careers/Job-Description/Engineer-Cloud-Infrastructure-FedRAMP-Azure-AWS-DevOps-Remote-USA-Remote/45564"
   },
   {
-    "company": "NVIDIA Corporation",
-    "title": "Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027",
-    "location": "Santa Clara, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-15T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893399221268"
-  },
-  {
     "company": "Palantir Technologies",
     "title": "Full Stack Software Engineer - Sovereign AI Platform",
     "location": "New York, NY",
@@ -1813,17 +1769,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-14T23:59:45Z",
     "apply_url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply"
-  },
-  {
-    "company": "Databricks",
-    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T21:42:19Z",
-    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002"
   },
   {
     "company": "Code and Theory",
@@ -1849,14 +1794,14 @@
   },
   {
     "company": "AbbVie",
-    "title": "Associate Data Scientist II- Bioinformatics",
-    "location": "Cambridge, MA, us",
+    "title": "Staff Data Scientist",
+    "location": "North Chicago, IL, us",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "hybrid",
-    "posted_at": "2026-12-11T19:00:20Z",
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017403526-associate-data-scientist-ii-bioinformatics?oga=true"
+    "posted_at": "2026-12-11T20:21:07Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017406774-staff-data-scientist?oga=true"
   },
   {
     "company": "Harness",
@@ -1870,17 +1815,6 @@
     "apply_url": "https://www.harness.io/company/jobs/apply?gh_jid=5323225007&gh_jid=5323225007"
   },
   {
-    "company": "Dropbox",
-    "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
-    "location": "Remote - US: All locations",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-09T23:28:11Z",
-    "apply_url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
-  },
-  {
     "company": "Greenlight Financial Technology",
     "title": "Senior Product Designer",
     "location": "Atlanta (Remote Friendly)",
@@ -1892,15 +1826,15 @@
     "apply_url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f/apply"
   },
   {
-    "company": "AbbVie",
-    "title": "Full-Stack Software Engineer II",
-    "location": "Mettawa, IL, us",
+    "company": "Dropbox",
+    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+    "location": "Remote - US: All locations",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-08T23:05:01Z",
-    "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017328236-full-stack-software-engineer-ii?oga=true"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-09T19:48:03Z",
+    "apply_url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
   },
   {
     "company": "Mirantis",
@@ -2079,17 +2013,6 @@
     "apply_url": "https://goflexcar.applytojob.com/apply/jobs/details/obOTfZEA5V"
   },
   {
-    "company": "Wells Fargo",
-    "title": "Vice President ( Lead Securities Python Quantitative Developer )",
-    "location": "CHARLOTTE, NC",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-01T00:00:00Z",
-    "apply_url": "https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/CHARLOTTE-NC/Vice-President---Lead-Securities-Python-Quantitative-Developer--_R-585626"
-  },
-  {
     "company": "Spry Methods",
     "title": "Data Engineer / Analyst",
     "location": "Clarksburg, WV",
@@ -2198,5 +2121,82 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-18T20:13:52Z",
     "apply_url": "https://jobs.lever.co/floqast/da7d871f-57c8-43e0-a974-030a9fc4cf8e/apply"
+  },
+  {
+    "company": "Freshworks",
+    "title": "Staff Backend AI Platform Engineer",
+    "location": "San Mateo, CA, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-18T14:58:49Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer?oga=true"
+  },
+  {
+    "company": "SentinelOne",
+    "title": "Technical Program Manager, Product & Technology Strategic Partnerships",
+    "location": "United States - Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-17T16:43:50Z",
+    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=8204507003"
+  },
+  {
+    "company": "Loop",
+    "title": "AI Software Engineer, Full-Stack (Chicago)",
+    "location": "Chicago, IL",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-16T17:03:21Z",
+    "apply_url": "https://ats.rippling.com/loop/jobs/4bb389eb-3798-4ee7-87e5-faea19d95a79"
+  },
+  {
+    "company": "Roblox",
+    "title": "Principal Software Engineer, Creator Analytics",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T20:39:22Z",
+    "apply_url": "https://careers.roblox.com/jobs/8310779?gh_jid=8310779"
+  },
+  {
+    "company": "Trilogy Federal",
+    "title": "Data Engineer",
+    "location": "Arlington, VA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-13T16:49:13Z",
+    "apply_url": "https://jobs.lever.co/TrilogyFederal/7f09d950-a828-43c3-b1e6-86fac9f5d7c7/apply"
+  },
+  {
+    "company": "Qualtrics",
+    "title": "Principal Technical Customer Manager - Product & Services",
+    "location": "Chicago, Illinois, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T00:47:31Z",
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8380009?gh_jid=8380009"
+  },
+  {
+    "company": "Qualtrics",
+    "title": "Senior Analyst, Technical Customer Manager - Product & Services",
+    "location": "Washington, District of Columbia, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T00:45:28Z",
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8384705?gh_jid=8384705"
   }
 ]
