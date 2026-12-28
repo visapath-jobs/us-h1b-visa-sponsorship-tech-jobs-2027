@@ -1,6 +1,17 @@
 [
   {
     "company": "True Talent Solutions Partners",
+    "title": "Staff Software Engineer",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": "USD 250,000–320,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-25T02:21:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e0e882e8-09df-4b3c-b5d8-c976634f7385/application"
+  },
+  {
+    "company": "True Talent Solutions Partners",
     "title": "Product Manager, Enterprise Finance",
     "location": "San Francisco",
     "country": "US",
@@ -86,17 +97,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T17:51:01Z",
     "apply_url": "https://jobs.ashbyhq.com/beaconai/dd688fff-2702-452e-a558-cebff65f51df/application"
-  },
-  {
-    "company": "True Talent Solutions Partners",
-    "title": "Machine Learning Infrastructure Engineer",
-    "location": "San Francisco",
-    "country": "US",
-    "salary": "USD 200,000–400,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-23T17:37:07Z",
-    "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e15ac997-b036-4da6-aad1-bdfc1cb19de7/application"
   },
   {
     "company": "Casepoint",
@@ -1540,17 +1540,6 @@
     "apply_url": "https://columbiabank.wd108.myworkdayjobs.com/Columbia/job/Denver-Colorado/Technical-Product-Manager_JR104364"
   },
   {
-    "company": "HudsonAlpha Institute for Biotechnology",
-    "title": "HudsonAlpha - Software Engineer, Enterprise Applications",
-    "location": "601 Genome Way Northwest, Huntsville, AL, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "apply_url": "https://hudsonalpha.applicantpro.com/jobs/4312308"
-  },
-  {
     "company": "Illumina",
     "title": "Sr. Staff Software Technical Product Manager - Genomic AI",
     "location": "US - Remote",
@@ -2165,6 +2154,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-13T20:39:22Z",
     "apply_url": "https://careers.roblox.com/jobs/8310779?gh_jid=8310779"
+  },
+  {
+    "company": "Trilogy Federal",
+    "title": "Full Stack Engineer – CDW Migration",
+    "location": "Arlington, VA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-13T17:00:35Z",
+    "apply_url": "https://jobs.lever.co/TrilogyFederal/47d2b901-b9f3-4fb8-989c-21ded1bb862d/apply"
   },
   {
     "company": "Trilogy Federal",
