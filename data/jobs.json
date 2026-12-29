@@ -143,17 +143,6 @@
     "apply_url": "https://trustcareers.si.edu/en/postings/84ea59bb-92d2-4ff6-a2e2-b0af82269c9e"
   },
   {
-    "company": "Select Minds LLC",
-    "title": "Senior Product Manager",
-    "location": "Livonia-48152 Hybrid - US, MI",
-    "country": "US",
-    "salary": "USD 120,000–130,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T16:29:48Z",
-    "apply_url": "https://select-minds-llc.careerplug.com/jobs/3746242"
-  },
-  {
     "company": "Rogue Credit Union",
     "title": "AI Automation Engineer II",
     "location": "South Medford Plaza, Medford, OR, US; Remote OR, OR, US; Remote ID, ID, US; Remote CA",
@@ -1001,17 +990,6 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5087409101"
   },
   {
-    "company": "TEKsystems",
-    "title": "Data Scientist",
-    "location": "Cupertino, California, USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T17:03:16Z",
-    "apply_url": "https://careers.teksystems.com/us/en/job/JP-006492654"
-  },
-  {
     "company": "Coupa Software, Inc.",
     "title": "Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)",
     "location": "San Francisco Bay Area, United States",
@@ -1021,6 +999,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T15:06:23Z",
     "apply_url": "https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547/apply"
+  },
+  {
+    "company": "Armstrong World Industries",
+    "title": "Product Designer",
+    "location": "Illinois, United States, Chicago",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://career4.successfactors.com/sfcareer/jobreqcareer?jobId=45929&company=Armstrong"
   },
   {
     "company": "Airbnb",
@@ -1351,6 +1340,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Sr-Staff-Software-Technical-Product-Manager---AI_43905-JOB"
+  },
+  {
+    "company": "Qualcomm",
+    "title": "Staff Data Center Emulation Engineer",
+    "location": "San Diego, CA, US; San Jose, CA, US; Santa Clara, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722778914"
   },
   {
     "company": "Salesforce",
