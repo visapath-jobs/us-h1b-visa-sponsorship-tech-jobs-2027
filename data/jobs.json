@@ -429,6 +429,17 @@
     "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D108088&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29008"
   },
   {
+    "company": "Otter.ai",
+    "title": "Senior Software Engineer (AI Agent & LLM)",
+    "location": "Mountain View, CA, United States",
+    "country": "US",
+    "salary": "USD 185,000–230,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-08-05T00:13:09Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/PZmmrc/jobs/senior-software-engineer-ai-agent-llm_mountain-view-ca_57s7wt37"
+  },
+  {
     "company": "Profound",
     "title": "Member of Technical Staff, Analytics Engineer",
     "location": "New York, New York",
@@ -1518,6 +1529,17 @@
     "apply_url": "https://nvidia.eightfold.ai/careers/job/893399353732"
   },
   {
+    "company": "Roblox",
+    "title": "[2027] Machine Learning Engineer, Early Career",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T23:18:48Z",
+    "apply_url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186"
+  },
+  {
     "company": "LinkedIn",
     "title": "Senior Data Scientist",
     "location": "Sunnyvale, CA, us",
@@ -1747,17 +1769,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-10T17:52:30Z",
     "apply_url": "https://www.harness.io/company/jobs/apply?gh_jid=5323225007&gh_jid=5323225007"
-  },
-  {
-    "company": "Roblox",
-    "title": "Principal Machine Learning Engineer, Reliability",
-    "location": "San Mateo, CA, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-10T15:08:11Z",
-    "apply_url": "https://careers.roblox.com/jobs/8448432?gh_jid=8448432"
   },
   {
     "company": "Northwestern Memorial Healthcare",
@@ -2099,17 +2110,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-18T20:13:52Z",
     "apply_url": "https://jobs.lever.co/floqast/da7d871f-57c8-43e0-a974-030a9fc4cf8e/apply"
-  },
-  {
-    "company": "FloQast",
-    "title": "Senior Machine Learning Engineer",
-    "location": "San Jose, California",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-18T19:50:57Z",
-    "apply_url": "https://jobs.lever.co/floqast/4d67a4dd-c2f3-4542-a95a-cd40647d4b07/apply"
   },
   {
     "company": "Freshworks",
