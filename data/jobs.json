@@ -551,6 +551,17 @@
   },
   {
     "company": "C&S Wholesale Grocers",
+    "title": "Financial Analyst - Operations",
+    "location": "Keene, NH",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-28T00:00:00Z",
+    "apply_url": "https://cswg.wd1.myworkdayjobs.com/cs_careers/job/Keene-NH/Financial-Analyst---Operations_R-269061"
+  },
+  {
+    "company": "C&S Wholesale Grocers",
     "title": "Financial Planning & Analysis Analyst",
     "location": "Keene, NH | Walpole, NH | Putney, VT | Bellows Falls, VT | Brattleboro, VT | Winchester, NH | Chesterfield, NH | Swanzey, NH | Hinsdale, NH",
     "country": "US",
@@ -924,17 +935,6 @@
     "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4747807"
   },
   {
-    "company": "Cincinnati Children's Hospital Medical Center",
-    "title": "Financial Analyst 1",
-    "location": "Cincinnati, Ohio, United States of America",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T08:00:00Z",
-    "apply_url": "https://jobs.cincinnatichildrens.org/us/en/job/JR228106"
-  },
-  {
     "company": "CarParts.com",
     "title": "Junior AI/ML Engineer",
     "location": "Long Beach, CA, US",
@@ -955,17 +955,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T06:14:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&ccId=19000101_000001&lang=en_US&jobId=9200901813786_214&source=CC2"
-  },
-  {
-    "company": "CarParts.com",
-    "title": "Sr. Financial Analyst, FP&A",
-    "location": "Long Beach, CA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T06:13:00Z",
-    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&ccId=19000101_000001&lang=en_US&jobId=9200904860270_106&source=CC2"
   },
   {
     "company": "OEConnection",
@@ -1738,6 +1727,17 @@
     "apply_url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
   },
   {
+    "company": "CarParts.com",
+    "title": "Software Engineer II, Backend (Commerce Platforms)",
+    "location": "Long Beach, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T07:20:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&ccId=19000101_000001&lang=en_US&jobId=9200894576921_75&source=CC2"
+  },
+  {
     "company": "AbbVie",
     "title": "Senior Financial Analyst",
     "location": "North Chicago, IL, us",
@@ -1791,6 +1791,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-14T17:52:28Z",
     "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000167011549-financial-analyst-graphics-solutions?oga=true"
+  },
+  {
+    "company": "Code and Theory",
+    "title": "Lead Backend Engineer, Agentic (US)",
+    "location": "San Francisco, California, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T17:01:03Z",
+    "apply_url": "https://www.codeandtheory.com/careers/8985341002?gh_jid=8985341002"
   },
   {
     "company": "Nymbus, Inc.",
@@ -2077,17 +2088,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-30T15:57:55Z",
     "apply_url": "https://jobs.lever.co/workwave/a48afeb3-384a-4f72-bb2e-ea8f0ec39674/apply"
-  },
-  {
-    "company": "Klaviyo",
-    "title": "Lead Security Engineer, Cloud Infrastructure",
-    "location": "Boston, MA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-27T18:01:49Z",
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003"
   },
   {
     "company": "Flatiron Health",
