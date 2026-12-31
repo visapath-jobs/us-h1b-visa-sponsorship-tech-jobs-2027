@@ -154,6 +154,17 @@
     "apply_url": "https://jobs.ashbyhq.com/Grindr%20LLC/5bd2d96e-5850-44cf-b30d-4748de574dc6/application"
   },
   {
+    "company": "Socure",
+    "title": "Data Scientist II, Client Analysis",
+    "location": "Hub - New York; Hub - San Francisco; Hub - Miami; Hub - Washington DC; Hub - Seattle",
+    "country": "US",
+    "salary": "USD 150,000–175,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-22T21:36:56Z",
+    "apply_url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576/application"
+  },
+  {
     "company": "Rogue Credit Union",
     "title": "AI Automation Engineer II",
     "location": "South Medford Plaza, Medford, OR, US; Remote OR, OR, US; Remote ID, ID, US; Remote CA",
@@ -308,6 +319,17 @@
     "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
   },
   {
+    "company": "Dropbox",
+    "title": "Staff Infrastructure Software Engineer (Tigris Agent Cloud)",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 198,600–335,800/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T00:08:46Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/890ZLu/jobs/staff-infrastructure-software-engineer-tigris-agent-cloud_us_kglpw5ty"
+  },
+  {
     "company": "Stellar Cyber",
     "title": "Machine Learning Infrastructure Engineer (LLM & Agentic AI)",
     "location": "United States",
@@ -449,6 +471,28 @@
     "workplace_type": "onsite",
     "posted_at": "2026-06-16T19:00:10Z",
     "apply_url": "https://jobs.lever.co/mcchrystalgroup/461c34e0-ceb5-4797-9403-9f9cad4b9da9/apply"
+  },
+  {
+    "company": "Ekimetrics",
+    "title": "Business Scientist, Data Science and Marketing Effectiveness",
+    "location": "New York",
+    "country": "US",
+    "salary": "USD 85,000–93,333/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-04-17T18:35:08Z",
+    "apply_url": "https://jobs.lever.co/ekimetrics/261ac47d-76be-4615-98d9-67e676e219af/apply"
+  },
+  {
+    "company": "Ekimetrics",
+    "title": "Junior Business Scientist, Data Science and Marketing Effectiveness",
+    "location": "New York",
+    "country": "US",
+    "salary": "USD 75,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2025-11-20T16:06:55Z",
+    "apply_url": "https://jobs.lever.co/ekimetrics/d9d64766-3d42-4ba9-94d4-f74cdaf20065/apply"
   },
   {
     "company": "Extreme Networks",
@@ -715,61 +759,6 @@
     "apply_url": "https://ats.rippling.com/preveil/jobs/5b29a207-61b0-4c1a-9eef-73cd16ff9907"
   },
   {
-    "company": "Booz Allen Hamilton",
-    "title": "Data Scientist, Lead",
-    "location": "Washington, DC",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/Data-Scientist--Lead_R0255896"
-  },
-  {
-    "company": "Booz Allen Hamilton",
-    "title": "Technical Targeting and SI-Enabled Data Scientist",
-    "location": "McLean, VA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Technical-Targeting-and-SI-Enabled-Data-Scientist_R0255903"
-  },
-  {
-    "company": "Genpact",
-    "title": "Lead Backend Engineer 4C",
-    "location": "3409-G-LLC: C/O DataBank, 400S. Akard, Dallas, TX",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-G-LLC-CO-DataBank-400S-Akard-Dallas-TX/Lead-Backend-Engineer-4C_JR10042523"
-  },
-  {
-    "company": "Humana",
-    "title": "Senior Full Stack Engineer - NBA",
-    "location": "Remote Nationwide",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Nationwide/Senior-Full-Stack-Engineer---NBA_R-426819"
-  },
-  {
-    "company": "Leidos",
-    "title": "Data Scientist",
-    "location": "Odenton, MD",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://leidos.wd5.myworkdayjobs.com/external/job/Odenton-MD/Data-Scientist_R-00199827"
-  },
-  {
     "company": "Maxim Healthcare Services",
     "title": "Financial Analyst II - Corporate (On-Site)",
     "location": "Columbia, MD, US",
@@ -814,17 +803,6 @@
     "apply_url": "https://jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4/apply"
   },
   {
-    "company": "Consilio",
-    "title": "Senior Software Engineer (Full Stack)",
-    "location": "Virtual US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T21:18:08Z",
-    "apply_url": "https://job-boards.greenhouse.io/consilio/jobs/4567759009"
-  },
-  {
     "company": "Dataiku",
     "title": "Sr Data Scientist",
     "location": "United States, Remote",
@@ -856,17 +834,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-23T19:11:35Z",
     "apply_url": "https://superdispatch.breezy.hr/p/0f9ff5beb631-sr-product-marketing-manager"
-  },
-  {
-    "company": "Lockheed Martin",
-    "title": "Full Stack Engineer Sr Stf - E5",
-    "location": "Fort Worth, TX, US; Marietta, GA, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-23T18:52:33Z",
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478362868"
   },
   {
     "company": "Quva Pharma",
@@ -1188,17 +1155,6 @@
     "apply_url": "https://jobs.lever.co/mulliganfunding/31483d10-4e79-444a-834b-0e8878d82591/apply"
   },
   {
-    "company": "Pickle Robot Company",
-    "title": "Simulation Software Engineer – Robotics Platform",
-    "location": "Charlestown, MA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-21T18:40:51Z",
-    "apply_url": "https://jobs.lever.co/picklerobot/eb8cd96f-e38d-472f-aba8-60c7ec79bbda/apply"
-  },
-  {
     "company": "Loft Orbital Solutions",
     "title": "Backend Engineer - Execution & Insights",
     "location": "Golden, CO",
@@ -1387,6 +1343,17 @@
   },
   {
     "company": "RouteOne",
+    "title": "Software Engineer Intern -.NET - Summer 2027",
+    "location": "Farmington Hills, MI, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T20:02:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&ccId=19000101_000001&lang=en_US&jobId=9203171126782_1&source=CC2"
+  },
+  {
+    "company": "RouteOne",
     "title": "Software Engineer Intern - Java - Summer 2027",
     "location": "Farmington Hills, MI, US",
     "country": "US",
@@ -1472,6 +1439,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-18T00:00:00Z",
     "apply_url": "https://hudsonalpha.applicantpro.com/jobs/4312308"
+  },
+  {
+    "company": "Qualcomm",
+    "title": "Data Center Emulation Engineer",
+    "location": "San Diego, CA, US; San Jose, CA, US; Santa Clara, CA, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722779702"
   },
   {
     "company": "Salesforce",
@@ -1672,17 +1650,6 @@
     "apply_url": "https://job-boards.greenhouse.io/imanage/jobs/4545565009"
   },
   {
-    "company": "Color Health",
-    "title": "Senior Analytics Engineer",
-    "location": "South San Francisco, California",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-15T20:59:46Z",
-    "apply_url": "https://jobs.ashbyhq.com/color-health/97a3421c-7995-494e-9f33-931d9820baf6/application"
-  },
-  {
     "company": "Nymbus, Inc.",
     "title": "Technical Product Manager (Builder) - Payments",
     "location": "Remote - United States",
@@ -1771,15 +1738,15 @@
     "apply_url": "https://uchicago.wd5.myworkdayjobs.com/external/job/Chicago-IL/Climate-Staff-Research-Scientist--Climate-Science-for-AI-Weather-Forecasting_JR36091"
   },
   {
-    "company": "Chicago Public Media",
-    "title": "Senior Product Designer",
-    "location": "Chicago, IL (Hybrid workplace)",
+    "company": "Palantir Technologies",
+    "title": "Full Stack Software Engineer - Sovereign AI Platform",
+    "location": "New York, NY",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T21:09:02Z",
-    "apply_url": "https://job-boards.greenhouse.io/cpm/jobs/4735617006"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-14T23:59:45Z",
+    "apply_url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply"
   },
   {
     "company": "Appian Corporation",
@@ -1947,6 +1914,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166050929-staff-product-designer-search-and-conversational-ai?oga=true"
   },
   {
+    "company": "Wellfit Technologies",
+    "title": "Full-Stack Software Engineer II, Plans",
+    "location": "Irving, TX",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-08T18:48:50Z",
+    "apply_url": "https://jobs.lever.co/wellfit/3ec39b05-8593-4e16-9432-70e4b36c6484/apply"
+  },
+  {
     "company": "NationsBenefits, LLC",
     "title": "Sr Staff Engineer – Data Analytics",
     "location": "United States",
@@ -1967,6 +1945,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-08T16:12:33Z",
     "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017309256-ai-technical-product-manager-dean-s-office?oga=true"
+  },
+  {
+    "company": "Qualtrics",
+    "title": "Technical Senior Product Marketing Manager, XM Data & AI Platform",
+    "location": "United States (Remote)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T15:39:23Z",
+    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8460628?gh_jid=8460628"
   },
   {
     "company": "TraceLink, Inc",
@@ -2068,6 +2057,17 @@
     "apply_url": "https://goflexcar.applytojob.com/apply/jobs/details/obOTfZEA5V"
   },
   {
+    "company": "15Five",
+    "title": "Senior Data Scientist",
+    "location": "US, Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-30T23:01:36Z",
+    "apply_url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be/apply"
+  },
+  {
     "company": "Spry Methods",
     "title": "Data Engineer / Analyst",
     "location": "Clarksburg, WV",
@@ -2088,6 +2088,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-30T15:57:55Z",
     "apply_url": "https://jobs.lever.co/workwave/a48afeb3-384a-4f72-bb2e-ea8f0ec39674/apply"
+  },
+  {
+    "company": "Klaviyo",
+    "title": "Lead Security Engineer, Cloud Infrastructure",
+    "location": "Boston, MA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-27T18:01:49Z",
+    "apply_url": "https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003"
   },
   {
     "company": "Flatiron Health",
@@ -2167,6 +2178,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer?oga=true"
   },
   {
+    "company": "Mirantis",
+    "title": "Software Engineer, Backend (Go)",
+    "location": "Raleigh, NC, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-17T23:19:37Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029-software-engineer-backend-go-?oga=true"
+  },
+  {
     "company": "Global Lending Services",
     "title": "Financial Analyst",
     "location": "Greenville, South Carolina",
@@ -2176,27 +2198,5 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-16T22:52:34Z",
     "apply_url": "https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d/apply"
-  },
-  {
-    "company": "Loop",
-    "title": "AI Software Engineer, Full-Stack (Chicago)",
-    "location": "Chicago, IL",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-16T17:03:21Z",
-    "apply_url": "https://ats.rippling.com/loop/jobs/4bb389eb-3798-4ee7-87e5-faea19d95a79"
-  },
-  {
-    "company": "Trilogy Federal",
-    "title": "Data Engineer",
-    "location": "Arlington, VA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T16:49:13Z",
-    "apply_url": "https://jobs.lever.co/TrilogyFederal/7f09d950-a828-43c3-b1e6-86fac9f5d7c7/apply"
   }
 ]
