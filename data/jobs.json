@@ -264,6 +264,17 @@
     "apply_url": "https://jobs.ashbyhq.com/brooklinen/811b0128-b3ce-4247-92fb-59c9b0b6839e/application"
   },
   {
+    "company": "Infinite Campus",
+    "title": "SOFTWARE ENGINEER, SR. - CLOUD (503A9926)",
+    "location": "Minneapolis, Minneapolis, MN, US",
+    "country": "US",
+    "salary": "USD 113,018.94–145,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T02:52:00Z",
+    "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=901f2299-0e41-47d8-bbb1-04f9f6d48676&ccId=19000101_000001&lang=en_US&jobId=9201126041048_1&source=CC2"
+  },
+  {
     "company": "Hinge Health",
     "title": "Senior Financial Analyst, Strategic Finance (R&D & Reporting)",
     "location": "San Francisco-HQ",
@@ -306,17 +317,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:04:04Z",
     "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
-  },
-  {
-    "company": "Dropbox",
-    "title": "Staff Infrastructure Software Engineer (Tigris Agent Cloud)",
-    "location": "United States",
-    "country": "US",
-    "salary": "USD 198,600–335,800/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-14T00:08:46Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/890ZLu/jobs/staff-infrastructure-software-engineer-tigris-agent-cloud_us_kglpw5ty"
   },
   {
     "company": "Stellar Cyber",
@@ -1826,6 +1826,17 @@
     "apply_url": "https://www.harness.io/company/jobs/apply?gh_jid=5323225007&gh_jid=5323225007"
   },
   {
+    "company": "Roblox",
+    "title": "Principal Machine Learning Engineer, Reliability",
+    "location": "San Mateo, CA, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T15:08:11Z",
+    "apply_url": "https://careers.roblox.com/jobs/8448432?gh_jid=8448432"
+  },
+  {
     "company": "Northwestern Memorial Healthcare",
     "title": "Senior Financial Analyst",
     "location": "Chicago, IL, us",
@@ -2187,16 +2198,5 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-16T22:52:34Z",
     "apply_url": "https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d/apply"
-  },
-  {
-    "company": "Loop",
-    "title": "AI Software Engineer, Full-Stack (Chicago)",
-    "location": "Chicago, IL",
-    "country": "US",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-16T17:03:21Z",
-    "apply_url": "https://ats.rippling.com/loop/jobs/4bb389eb-3798-4ee7-87e5-faea19d95a79"
   }
 ]
