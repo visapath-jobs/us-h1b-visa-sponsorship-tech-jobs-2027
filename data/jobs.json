@@ -176,17 +176,6 @@
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&lang=en_US&jobId=9202986991554_100&source=CC2"
   },
   {
-    "company": "US Mobile",
-    "title": "Lead Product Designer",
-    "location": "New York City",
-    "country": "US",
-    "salary": "USD 180,000–230,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-12-21T22:12:33Z",
-    "apply_url": "https://wellfound.com/jobs/4522894-lead-product-designer"
-  },
-  {
     "company": "Select Minds LLC",
     "title": "Senior IT Infrastructure & Data Center Operations Engineer",
     "location": "Livonia, MI",
@@ -1848,17 +1837,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166450940-senior-financial-analyst-?oga=true"
   },
   {
-    "company": "Greenlight Financial Technology",
-    "title": "Senior Product Designer",
-    "location": "Atlanta (Remote Friendly)",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-09T22:55:46Z",
-    "apply_url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f/apply"
-  },
-  {
     "company": "Dropbox",
     "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
     "location": "Remote - US: All locations",
@@ -2011,6 +1989,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-04T00:00:00Z",
     "apply_url": "https://apply.workable.com/j/A6B4613E11/apply"
+  },
+  {
+    "company": "Analytic Partners",
+    "title": "Product Designer",
+    "location": "New York, New York, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-02T15:18:14Z",
+    "apply_url": "https://jobs.lever.co/analyticpartners/fe056813-7e5c-44c4-8620-6d33c7b88f12/apply"
   },
   {
     "company": "OneBlood",
@@ -2198,5 +2187,16 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-16T22:52:34Z",
     "apply_url": "https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d/apply"
+  },
+  {
+    "company": "Loop",
+    "title": "AI Software Engineer, Full-Stack (Chicago)",
+    "location": "Chicago, IL",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-16T17:03:21Z",
+    "apply_url": "https://ats.rippling.com/loop/jobs/4bb389eb-3798-4ee7-87e5-faea19d95a79"
   }
 ]
