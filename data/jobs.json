@@ -319,6 +319,17 @@
     "apply_url": "https://jobs.ashbyhq.com/fal-ai/acdc7a13-1b96-4b7c-9764-22b3c14e5014/application"
   },
   {
+    "company": "Dropbox",
+    "title": "Staff Infrastructure Software Engineer (Tigris Agent Cloud)",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 198,600–335,800/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T00:08:46Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/890ZLu/jobs/staff-infrastructure-software-engineer-tigris-agent-cloud_us_kglpw5ty"
+  },
+  {
     "company": "Stellar Cyber",
     "title": "Machine Learning Infrastructure Engineer (LLM & Agentic AI)",
     "location": "United States",
@@ -704,50 +715,6 @@
     "apply_url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Java-Full-Stack-Engineer_41135"
   },
   {
-    "company": "NVIDIA",
-    "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-    "location": "US, CA, Santa Clara | US, Remote",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T00:00:00Z",
-    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Kubernetes-and-Virtualization---DGX-Cloud_JR2007944"
-  },
-  {
-    "company": "NVIDIA Corporation",
-    "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-    "location": "Santa Clara, CA, US; US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-25T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893392096810"
-  },
-  {
-    "company": "Harness",
-    "title": "AI Applied Engineer",
-    "location": "U.S. (Remote)",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T20:18:59Z",
-    "apply_url": "https://www.harness.io/company/jobs/apply?gh_jid=5336506007&gh_jid=5336506007"
-  },
-  {
-    "company": "Aston Carter",
-    "title": "Financial Analyst",
-    "location": "Warren, Massachusetts, USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T18:06:09Z",
-    "apply_url": "https://careers.astoncarter.com/us/en/job/JP-006495463"
-  },
-  {
     "company": "PreVeil Inc",
     "title": "Senior Product Manager, Admin Experience and Identity",
     "location": "Remote (United States)",
@@ -757,6 +724,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-24T14:46:18Z",
     "apply_url": "https://ats.rippling.com/preveil/jobs/5b29a207-61b0-4c1a-9eef-73cd16ff9907"
+  },
+  {
+    "company": "Maxim Healthcare Services",
+    "title": "Financial Analyst II - Corporate (On-Site)",
+    "location": "Columbia, MD, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T00:00:00Z",
+    "apply_url": "https://careers.maximhealthcare.com/job/columbia/financial-analyst-ii-corporate-on-site/49382/103394758208"
   },
   {
     "company": "NVIDIA Corporation",
@@ -790,6 +768,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-23T21:43:52Z",
     "apply_url": "https://jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4/apply"
+  },
+  {
+    "company": "Consilio",
+    "title": "Senior Software Engineer (Full Stack)",
+    "location": "Virtual US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T21:18:08Z",
+    "apply_url": "https://job-boards.greenhouse.io/consilio/jobs/4567759009"
   },
   {
     "company": "Dataiku",
@@ -1540,6 +1529,17 @@
     "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Technical-Product-Marketing-Manager--NVIDIA-Dynamo_JR2031971"
   },
   {
+    "company": "NVIDIA Corporation",
+    "title": "Senior Technical Product Marketing Manager, NVIDIA Dynamo",
+    "location": "Santa Clara, CA, US; CA,US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://nvidia.eightfold.ai/careers/job/893399391568"
+  },
+  {
     "company": "Zscaler",
     "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations",
     "location": "Santa Clara, California, USA",
@@ -1716,6 +1716,17 @@
     "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Allen-TX-TX139/Cloud-Infrastructure-Engineer_R70569"
   },
   {
+    "company": "NVIDIA",
+    "title": "Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027",
+    "location": "US, CA, Santa Clara",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1"
+  },
+  {
     "company": "University of Chicago",
     "title": "Climate Staff Research Scientist, Climate Science for AI Weather Forecasting",
     "location": "Chicago, IL",
@@ -1769,6 +1780,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T17:01:03Z",
     "apply_url": "https://www.codeandtheory.com/careers/8985341002?gh_jid=8985341002"
+  },
+  {
+    "company": "Mathematica",
+    "title": "Senior Cloud Infrastructure Engineer",
+    "location": "Princeton, NJ, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "apply_url": "https://mathematica.csod.com/ux/ats/careersite/4/home/requisition/424?c=mathematica"
   },
   {
     "company": "Nymbus, Inc.",
@@ -1868,6 +1890,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-09T14:05:50Z",
     "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017336186-financial-analyst-i?oga=true"
+  },
+  {
+    "company": "Pinterest",
+    "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+    "location": "San Francisco, CA, US; Remote, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-08T22:13:00Z",
+    "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429"
   },
   {
     "company": "Mirantis",
@@ -2090,17 +2123,6 @@
     "apply_url": "https://jobs.lever.co/workwave/a48afeb3-384a-4f72-bb2e-ea8f0ec39674/apply"
   },
   {
-    "company": "Klaviyo",
-    "title": "Lead Security Engineer, Cloud Infrastructure",
-    "location": "Boston, MA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-27T18:01:49Z",
-    "apply_url": "https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003"
-  },
-  {
     "company": "Flatiron Health",
     "title": "Senior Data Analytics Engineer",
     "location": "NY office",
@@ -2176,27 +2198,5 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-18T14:58:49Z",
     "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer?oga=true"
-  },
-  {
-    "company": "Mirantis",
-    "title": "Software Engineer, Backend (Go)",
-    "location": "Raleigh, NC, us",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-17T23:19:37Z",
-    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029-software-engineer-backend-go-?oga=true"
-  },
-  {
-    "company": "Global Lending Services",
-    "title": "Financial Analyst",
-    "location": "Greenville, South Carolina",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-16T22:52:34Z",
-    "apply_url": "https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d/apply"
   }
 ]
