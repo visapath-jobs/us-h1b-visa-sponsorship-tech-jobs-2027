@@ -715,17 +715,6 @@
     "apply_url": "https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Java-Full-Stack-Engineer_41135"
   },
   {
-    "company": "PreVeil Inc",
-    "title": "Senior Product Manager, Admin Experience and Identity",
-    "location": "Remote (United States)",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T14:46:18Z",
-    "apply_url": "https://ats.rippling.com/preveil/jobs/5b29a207-61b0-4c1a-9eef-73cd16ff9907"
-  },
-  {
     "company": "Maxim Healthcare Services",
     "title": "Financial Analyst II - Corporate (On-Site)",
     "location": "Columbia, MD, US",
@@ -825,17 +814,6 @@
     "apply_url": "https://recruiting2.ultipro.com/QUV1000QUVP/JobBoard/a39a76be-67b5-4156-9241-205a122ce850/OpportunityDetail?opportunityId=e57c451f-06d9-4116-a0aa-a57829e2fc87"
   },
   {
-    "company": "Rentspree",
-    "title": "Staff Product Designer",
-    "location": "Seattle, WA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T17:48:16Z",
-    "apply_url": "https://ats.rippling.com/rentspree/jobs/5eaa9538-e740-402e-bae6-fa00c30f432e"
-  },
-  {
     "company": "PreVeil Inc",
     "title": "Principal Product Manager, Collaboration & Productivity",
     "location": "Remote (United States)",
@@ -933,6 +911,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T00:55:00Z",
     "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5154a6eb-14d1-4663-b31c-c91a4fc4a51a&ccId=9200096284196_2&lang=en_US&jobId=9201861499802_68&source=CC2"
+  },
+  {
+    "company": "VulcanForms",
+    "title": "Sr. Program Manager, New Product Introduction",
+    "location": "Newburyport, MA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:19:19Z",
+    "apply_url": "https://ats.rippling.com/vulcanforms/jobs/49e396f9-6dfc-4fce-a943-892ca26893a2"
   },
   {
     "company": "RouteOne",
@@ -1749,6 +1738,17 @@
     "apply_url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c/apply"
   },
   {
+    "company": "Chicago Public Media",
+    "title": "Senior Product Designer",
+    "location": "Chicago, IL (Hybrid workplace)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T21:09:02Z",
+    "apply_url": "https://job-boards.greenhouse.io/cpm/jobs/4735617006"
+  },
+  {
     "company": "Appian Corporation",
     "title": "Machine Learning Engineer, Security Assurance, McLean, VA",
     "location": "McLean, Virginia",
@@ -1969,17 +1969,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017309256-ai-technical-product-manager-dean-s-office?oga=true"
   },
   {
-    "company": "Qualtrics",
-    "title": "Technical Senior Product Marketing Manager, XM Data & AI Platform",
-    "location": "United States (Remote)",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-08T15:39:23Z",
-    "apply_url": "https://www.qualtrics.com/careers/us/en/job/8460628?gh_jid=8460628"
-  },
-  {
     "company": "TraceLink, Inc",
     "title": "Applied Research Scientist, AI Agents",
     "location": "US - MA - Wilmington",
@@ -2198,5 +2187,16 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-18T14:58:49Z",
     "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer?oga=true"
+  },
+  {
+    "company": "Mirantis",
+    "title": "Software Engineer, Backend (Go)",
+    "location": "Raleigh, NC, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-17T23:19:37Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029-software-engineer-backend-go-?oga=true"
   }
 ]
