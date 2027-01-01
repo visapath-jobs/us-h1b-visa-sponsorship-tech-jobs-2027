@@ -165,6 +165,17 @@
     "apply_url": "https://jobs.ashbyhq.com/socure/095be3e2-8fbc-49c6-84cb-1d765d0a8576/application"
   },
   {
+    "company": "Select Minds LLC",
+    "title": "Senior Product Manager",
+    "location": "Livonia, MI 48152",
+    "country": "US",
+    "salary": "USD 120,000–130,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-22T16:29:48Z",
+    "apply_url": "https://select-minds-llc.careerplug.com/jobs/3746242"
+  },
+  {
     "company": "Rogue Credit Union",
     "title": "AI Automation Engineer II",
     "location": "South Medford Plaza, Medford, OR, US; Remote OR, OR, US; Remote ID, ID, US; Remote CA",
@@ -2187,16 +2198,5 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-11-18T14:58:49Z",
     "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer?oga=true"
-  },
-  {
-    "company": "Mirantis",
-    "title": "Software Engineer, Backend (Go)",
-    "location": "Raleigh, NC, us",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-17T23:19:37Z",
-    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029-software-engineer-backend-go-?oga=true"
   }
 ]
